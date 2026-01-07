@@ -1,0 +1,11 @@
+sheets: https://docs.google.com/spreadsheets/d/1EmFNocGM7x3QbcZXE63OzfPr6AsHgH7HaF7OqWsdvuk/edit?gid=1389108802#gid=1389108802
+
+tema 7 clusterin: https://colab.research.google.com/drive/1TrODPYMlvCkRqNMS1IHC2BLhFhVgh6Ty?usp=sharing
+
+asesorias: https://docs.google.com/spreadsheets/d/1tTlgCPjs3mYPN2xv3TD_oujSuuhFpk-F7KwSBIkoTp0/edit?gid=0#gid=0
+
+-------------
+
+redes neuronales 1: https://colab.research.google.com/drive/1lKoReqXaBwG4gKqphqVlRf7IZB1f52ct?usp=sharing
+lab cnn : https://colab.research.google.com/drive/1ZTbsm1CM3W8L-6aHk9WMqFUxFjsXgB5M?usp=sharing
+lstm: https://colab.research.google.com/drive/18rDh7RR67zpyf7hpRmYmD5olJu3oKXWW
